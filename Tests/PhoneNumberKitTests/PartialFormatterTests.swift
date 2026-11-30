@@ -96,19 +96,19 @@ final class PartialFormatterTests: XCTestCase {
         number = "268"
         XCTAssertEqual(partialFormatter.formatPartial(number), "268")
         number = "2684"
-        XCTAssertEqual(partialFormatter.formatPartial(number), "268-4")
+        XCTAssertEqual(partialFormatter.formatPartial(number), "268 4")
         number = "26846"
-        XCTAssertEqual(partialFormatter.formatPartial(number), "268-46")
+        XCTAssertEqual(partialFormatter.formatPartial(number), "268 46")
         number = "268464"
-        XCTAssertEqual(partialFormatter.formatPartial(number), "268-464")
+        XCTAssertEqual(partialFormatter.formatPartial(number), "268 464")
         number = "2684641"
-        XCTAssertEqual(partialFormatter.formatPartial(number), "268-4641")
+        XCTAssertEqual(partialFormatter.formatPartial(number), "268 4641")
         number = "26846412"
-        XCTAssertEqual(partialFormatter.formatPartial(number), "(268) 464-12")
+        XCTAssertEqual(partialFormatter.formatPartial(number), "(268) 464 12")
         number = "268464123"
-        XCTAssertEqual(partialFormatter.formatPartial(number), "(268) 464-123")
+        XCTAssertEqual(partialFormatter.formatPartial(number), "(268) 464 123")
         number = "2684641234"
-        XCTAssertEqual(partialFormatter.formatPartial(number), "(268) 464-1234")
+        XCTAssertEqual(partialFormatter.formatPartial(number), "(268) 464 1234")
     }
 
     // Input: +33689555555
@@ -248,19 +248,19 @@ final class PartialFormatterTests: XCTestCase {
         testNumber = "800"
         XCTAssertEqual(partialFormatter.formatPartial(testNumber), "800")
         testNumber = "8002"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "800-2")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "800 2")
         testNumber = "80025"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "800-25")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "800 25")
         testNumber = "800253"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "800-253")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "800 253")
         testNumber = "8002530"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "800-2530")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "800 2530")
         testNumber = "80025300"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(800) 253-00")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(800) 253 00")
         testNumber = "800253000"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(800) 253-000")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(800) 253 000")
         testNumber = "8002530000"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(800) 253-0000")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(800) 253 0000")
     }
 
     // Issue: https://github.com/marmelroy/PhoneNumberKit/issues/714
@@ -276,19 +276,19 @@ final class PartialFormatterTests: XCTestCase {
         testNumber = "314"
         XCTAssertEqual(partialFormatter.formatPartial(testNumber), "314")
         testNumber = "3148"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "314-8")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "314 8")
         testNumber = "31485"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "314-85")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "314 85")
         testNumber = "314852"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "314-852")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "314 852")
         testNumber = "3148525"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "314-8525")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "314 8525")
         testNumber = "31485254"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(314) 852-54")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(314) 852 54")
         testNumber = "314852547"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(314) 852-547")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(314) 852 547")
         testNumber = "3148525477"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(314) 852-5477")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(314) 852 5477")
     }
 
     // Issue: https://github.com/marmelroy/PhoneNumberKit/issues/602
@@ -303,19 +303,19 @@ final class PartialFormatterTests: XCTestCase {
         testNumber = "437"
         XCTAssertEqual(partialFormatter.formatPartial(testNumber), "437")
         testNumber = "4372"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "437-2")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "437 2")
         testNumber = "43722"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "437-22")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "437 22")
         testNumber = "437223"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "437-223")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "437 223")
         testNumber = "4372234"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "437-2234")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "437 2234")
         testNumber = "43722345"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(437) 223-45")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(437) 223 45")
         testNumber = "437223456"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(437) 223-456")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(437) 223 456")
         testNumber = "4372234563"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(437) 223-4563")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "(437) 223 4563")
     }
 
     // 07739555555
@@ -561,19 +561,19 @@ final class PartialFormatterTests: XCTestCase {
             XCTAssertEqual(partialFormatter.formatPartial("555 555 5555"), formatted)
         }
 
-        test(nil, "(555) 555-5555")
+        test(nil, "(555) 555 5555")
         test(0, "")
         test(1, "5")
         test(2, "55")
         test(3, "555")
-        test(4, "555-5")
-        test(5, "555-55")
-        test(6, "555-555")
-        test(7, "555-5555")
-        test(8, "(555) 555-55")
-        test(9, "(555) 555-555")
-        test(10, "(555) 555-5555")
-        test(11, "(555) 555-5555")
+        test(4, "555 5")
+        test(5, "555 55")
+        test(6, "555 555")
+        test(7, "555 5555")
+        test(8, "(555) 555 55")
+        test(9, "(555) 555 555")
+        test(10, "(555) 555 5555")
+        test(11, "(555) 555 5555")
     }
 
     // MARK: convenience initializer
@@ -582,7 +582,7 @@ final class PartialFormatterTests: XCTestCase {
         let partialFormatter = PartialFormatter(defaultRegion: "US")
 
         let testNumber = "8675309"
-        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "867-5309")
+        XCTAssertEqual(partialFormatter.formatPartial(testNumber), "867 5309")
     }
 
     // *144
