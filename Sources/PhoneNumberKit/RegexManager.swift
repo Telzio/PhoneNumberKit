@@ -116,6 +116,7 @@ final class RegexManager {
     // MARK: String and replace
 
     func replaceStringByRegex(_ pattern: String, string: String, template: String = "") -> String {
+        let displayTemplate = template.replacingOccurrences(of: "-", with: " ")
         do {
             var replacementResult = string
             let regex = try regexWithPattern(pattern)
@@ -127,12 +128,12 @@ final class RegexManager {
                         in: string,
                         options: [],
                         range: range,
-                        withTemplate: template
+                        withTemplate: displayTemplate
                     )
                 }
                 return replacementResult
             } else if matches.count > 1 {
-                replacementResult = regex.stringByReplacingMatches(in: string, withTemplate: template)
+                replacementResult = regex.stringByReplacingMatches(in: string, withTemplate: displayTemplate)
             }
             return replacementResult
         } catch {
